@@ -1,0 +1,37 @@
+# This repo holds notes only. Samples, captures and artefacts stay out of it.
+# Binaries and installers
+*.exe
+*.dll
+*.sys
+*.msi
+*.scr
+*.jar
+*.bin
+*.img
+*.iso
+
+# Archives, which is how samples usually arrive
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.gz
+
+# Captures and mail
+*.pcap
+*.pcapng
+*.har
+*.eml
+*.msg
+
+# Working folders for live material
+samples/
+raw/
+quarantine/
+loot/
+
+# Local cruft
+__pycache__/
+.DS_Store
+Thumbs.db
